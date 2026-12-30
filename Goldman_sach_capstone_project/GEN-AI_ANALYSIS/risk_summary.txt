@@ -1,0 +1,164 @@
+Total High-Risk Loans: 22685
+
+High-Risk Loans by State:
+state  loans_by_state
+   Ak              54
+   Al             299
+   Ar             220
+   Az             557
+   Ca            2804
+   Co             451
+   Ct             303
+   Dc              26
+   De              51
+   Fl            1902
+   Ga             716
+   Hi             143
+   Id              99
+   Il             869
+   In             411
+   Ks             221
+   Ky             217
+   La             273
+   Ma             429
+   Md             402
+   Me              82
+   Mi             626
+   Mn             385
+   Mo             413
+   Ms             153
+   Mt              77
+   Nc             694
+   Nd              63
+   Ne              98
+   Nh              91
+   Nj             664
+   Nm             137
+   Nv             347
+   Ny            1756
+   Oh             806
+   Ok             262
+   Or             316
+   Pa             753
+   Ri              85
+   Sc             321
+   Sd              72
+   Tn             427
+   Tx            1854
+   Ut             162
+   Va             578
+   Vt              41
+   Wa             481
+   Wi             342
+   Wv              95
+   Wy              57
+
+High-Risk Loans by Grade:
+grade  loans_by_grade
+    A            2798
+    B            4796
+    C            6495
+    D            5145
+    E            2353
+    F             817
+    G             281
+
+High-Risk Loans by Status:
+       loan_status  loans_by_status
+       Charged Off             1826
+           Current            15258
+           Default                4
+        Fully Paid             4893
+   In Grace Period              185
+ Late (16-30 days)               93
+Late (31-120 days)              426
+
+AI-READY PROMPT:
+
+You are a loan risk analyst.
+
+Analyse the following high-risk loan portfolio.
+
+Total High-Risk Loans: 22685
+
+High-Risk Loans by State:
+state  loans_by_state
+   Ak              54
+   Al             299
+   Ar             220
+   Az             557
+   Ca            2804
+   Co             451
+   Ct             303
+   Dc              26
+   De              51
+   Fl            1902
+   Ga             716
+   Hi             143
+   Id              99
+   Il             869
+   In             411
+   Ks             221
+   Ky             217
+   La             273
+   Ma             429
+   Md             402
+   Me              82
+   Mi             626
+   Mn             385
+   Mo             413
+   Ms             153
+   Mt              77
+   Nc             694
+   Nd              63
+   Ne              98
+   Nh              91
+   Nj             664
+   Nm             137
+   Nv             347
+   Ny            1756
+   Oh             806
+   Ok             262
+   Or             316
+   Pa             753
+   Ri              85
+   Sc             321
+   Sd              72
+   Tn             427
+   Tx            1854
+   Ut             162
+   Va             578
+   Vt              41
+   Wa             481
+   Wi             342
+   Wv              95
+   Wy              57
+
+High-Risk Loans by Grade:
+grade  loans_by_grade
+    A            2798
+    B            4796
+    C            6495
+    D            5145
+    E            2353
+    F             817
+    G             281
+
+High-Risk Loans by Loan Status:
+       loan_status  loans_by_status
+       Charged Off             1826
+           Current            15258
+           Default                4
+        Fully Paid             4893
+   In Grace Period              185
+ Late (16-30 days)               93
+Late (31-120 days)              426
+
+Identify:
+1. Important risk patterns.
+2. States requiring closer monitoring.
+3. Grades with the highest concentration of risk.
+4. Recommended monitoring actions.
+
+Use only the supplied information.
+Do not invent figures or assume causes.
